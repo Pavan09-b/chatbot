@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Chatbot Widget</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Chatbot Floating Button -->
+    <div id="chatbot-toggle">💬</div>
+
+    <!-- Chatbot Window -->
+    <div id="chatbot">
+        <div class="chat-header">
+            <span>AmplifyBot 🤖</span>
+            <button id="close-btn">✕</button>
+        </div>
+
+        <div class="chat-body" id="chat-body">
+            <!-- Messages will appear here -->
+        </div>
+
+        <div class="quick-replies" id="quick-replies">
+            <button>Pricing</button>
+            <button>Contact Support</button>
+            <button>Talk to Sales</button>
+        </div>
+
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="Type your message..." />
+            <button id="send-btn">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
